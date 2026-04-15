@@ -1,0 +1,24 @@
+Jackfruit Problems SET1 
+Q1. Algorithmic problem-solving fundamentals For each of the following problems, identify the problem type (sorting, searching, graph, combinatorial, etc.), propose a suitable algorithm design strategy, and justify your choice: 
+        (a) finding the shortest path in a road network, 
+        (b) scheduling jobs on a single machine to minimise latency, 
+        (c) detecting duplicate entries in a large database. 
+    1. Classify each problem using the standard taxonomy of important problem types. 
+    2. State the appropriate algorithm design strategy for each and explain why it fits. 
+    3. Describe the key steps in the general algorithm design and analysis process as applied to problem (b). 
+    4. Discuss the role of data structures in the efficiency of your proposed solution for (c).
+
+Q2. Brute-force selection sort and bubble sort Consider an array A = [64, 25, 12, 22, 11]. Trace both selection sort and bubble sort on this input. 
+    1. Show the state of the array after each pass for both algorithms. 
+    2. Count the exact number of comparisons and swaps performed by each algorithm on this input. 
+    3. Derive the best-case and worst-case comparison counts for both algorithms on an input of size n. 
+    4. Explain why both are classified as brute-force algorithms despite their different mechanics. 
+    5. Implement both algorithms and verify your hand-traced results programmatically. 
+
+Q3. Exhaustive search for the 0/1 knapsack problem You are given n items, each with a weight wᵢ and a value vᵢ, and a knapsack with capacity W. The exhaustive-search approach evaluates all 2ⁿ subsets. 
+Given items: {(w=2,v=3), (w=3,v=4), (w=4,v=5), (w=5,v=6)} and W = 8. 
+    1. Enumerate all feasible subsets and identify the optimal solution. 
+    2. Formally analyze the time complexity of the exhaustive-search approach. 
+    3. Implement the exhaustive-search solution using bit-masking. 
+    4. Experimentally plot the running time for n = 5, 10, 15, 20, 25 and compare the empirical growth against the theoretical O(2ⁿ) curve. 
+    5. Discuss the practical limits of exhaustive search and contrast with the dynamic programming alternative in terms of both time and space complexity. 

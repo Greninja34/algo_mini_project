@@ -1,0 +1,14 @@
+Dear Students
+     Google form will be shared by your respective section handling faculty to submit jackfruit assignment
+
+you will have to upload
+
+code: pdf with all 3/4 problem code + output screenshots (C programming language only no python :( )
+
+ppt :
+
+PPT to include
+ •Algorithm Design: A comprehensive explanation of the approach, including key ideas and relevant pseudocode.
+* Complexity Analysis: A justified evaluation of the algorithm’s time complexity.
+* Implementation Details: A description of the programming strategy, data structures employed, and design techniques used.
+* Experimental Evaluation: An outline of the input datasets, test cases considered, and an analysis of the obtained results.
